@@ -270,12 +270,12 @@ local function ShowKeyUI()
  local submitting = false
 
  local supportInfo = {
- { label = "Discord", value = "discord.gg/quantumonyx" },
+ { label = "Discord", value = "https://discord.gg/D9c4rAgMxj" },
  { label = "Game", value = (pcall(function()
  return game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name
  end) and game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name)
  or "Unknown" },
- { label = "Version", value = "v.Freemium" },
+ { label = "Version", value = "v.Unwrapped" },
  }
 
  local SG = Instance.new("ScreenGui")
